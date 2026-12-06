@@ -114,7 +114,7 @@ formBooking.addEventListener("submit", function(event){
 
 
      // textContent : digunakan untuk menampilkan teks di dalam element HTML
-     //innerhTML : membaca elemen html
+     //innerhTML : membaca element HTML
 
 
      //ambil data paket yang dipilih, lalu dihitung total harga
